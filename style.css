@@ -49,3 +49,11 @@ section:only-child{border-radius:9px;max-width:780px}
 .snug .choice{padding:.42em .7em;margin-top:.35em;line-height:1.24}.snug .action{margin-top:.4em}
 .words::after{content:'more ↓';position:absolute;left:0;right:0;bottom:0;padding:34px 0 7px;text-align:center;font:600 14px system-ui,sans-serif;color:#8a5a12;background:linear-gradient(#fffdf600,#fffdf6 62%);pointer-events:none;opacity:0;transition:opacity .2s}
 .words.more::after{opacity:1}
+/* iPhone, upright */
+.phone main{display:block;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:4px 8px 10px}
+.phone section{height:auto;overflow:visible}.phone .leaf{height:auto;overflow:visible}.phone .mid .inner{min-height:0}
+.phone .inner{padding:1em 1.1em 1.3em}.phone .words::after{display:none}
+.phone .choice{padding:.7em .8em;margin-top:.6em}
+.phone header{padding:4px 8px}
+.phone::after{content:'';position:fixed;left:8px;right:8px;bottom:env(safe-area-inset-bottom);height:44px;background:linear-gradient(#fffdf600,#fffdf6);pointer-events:none;opacity:0;transition:opacity .2s}
+.phone.below::after{opacity:1}
